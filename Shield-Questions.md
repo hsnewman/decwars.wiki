@@ -1,7 +1,13 @@
 Here are the shield questions:
 
 1.  what is the relationship between these 3 things:
-    a.  Shields are up!
+
+***
+   
+ a.  Shields are up!
+
+***
+
     b.  Shields are 100%
     c.  Ship damage is currently 0, but a max of 2,500.
 2.  An incoming torp, on the context above:
