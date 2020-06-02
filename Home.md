@@ -2,13 +2,17 @@ Welcome to the decwars wiki!
 
    Put a question mark at the end.  KB:  will do!
 
-hsn: Idea: instead of using username for ship names, assign a ship like C37 or E350 and use that? Thoughts?
+hsn: Idea: instead of usinshields down, = 6 x dist x dist = Eg username for ship names, assign a ship like C37 or E350 and use that? Thoughts?
 
 kpb:  how will player "scan", see grid, then know what ships they need to attack? (how is E350 displayed on scan grid?)
 
 Warp Questions:
 1. Normal behavior:  warp damage  = 0.  Max safe warp is 4.  Max unsafe warp is 6.  Is that correct?
+    HSN: Yes
 2. Moving horiz 3 spaces: what is cost?
+    HSN: shields down, = 6 x dist x dist = E
+         shields up = E x 2
+         Tractoring = E x 3
 2a.  What is the incremental cost to move "1 more space" horizontally?
 2b.  Overall, with shields up, how far "out and back" can a ship move without running out of energy?  (without sh en tr)
 2c.  Overall, with shields down, how far "out and back" can a ship move without running out of energy? 
