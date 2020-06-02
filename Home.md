@@ -24,13 +24,14 @@ Warp Questions:
 4. Shields up:  cost is doubled?
     HSN Yes
 5. Tractor on:  cost is tripled?
-    HSN Not yet but soon
+    HSN Yes
 6.  When "warp damage" >0 and <299, what is impact on actual navigation?  (If player types mov 4 4, what is chance they wiggle someplace else? - I think I saw that in original code somewhere - not sure)
     HSN: any damage to engines causes max warp 3 if damage is < 300. >300, engines are down.
 7.  When "warp damage" >=300, warp engines are inoperable.  Does player receive message?
 7a.  Does "warp damage" automatically, slowly repair, or does player specifically have to "repair warp engines?"
     HSN: Yes, all damage does but total ship damage. That only is done at bases.
 8.  How long does it take to "repair" 300 units of damage?
+    HSN (500 milliseconds 1/2 second per repair). If docked it will be accellerated. See decwars.txt
 9.  For each "repair warp engines" command, how long (in seconds) and how much energy, does it cost/take?
 10.  If player "repairs" warp engines back to "below 300" , partial warp engines are available, max warp is what?
 11.  Max safest warp speed is 4?  (I think I read that in orig code).
